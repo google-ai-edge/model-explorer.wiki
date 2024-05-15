@@ -16,7 +16,7 @@ designed to help you understand and debug your ML models. Key features include:
  
 *   **Popular ML Framework Support**
     
-    Works with popular ML formats like TensorFlow, JAX, TFLite, TensorFlow.js, and PyTorch.
+    Works with popular ML formats like TensorFlow, JAX, TFLite, TensorFlow.js, MLIR, and PyTorch.
 
 *   **Extension Support**
 
